@@ -1,0 +1,10 @@
+[project]
+name = "lumberwiz"
+version = "0.1.0"
+description = "Woodworking plan viewer and dimensional lumber cut-list verifier with embedded MCP server"
+license = "AGPL-3.0-only"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
